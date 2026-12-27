@@ -3,7 +3,7 @@
 
 package:
   name: r-bigsnpr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 074c55d5342c96d93a8299cd94b2e8561903ab6ff326c65a14bbbee02dc02821
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
